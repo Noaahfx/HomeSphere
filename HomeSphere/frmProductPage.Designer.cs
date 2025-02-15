@@ -41,6 +41,7 @@
             this.EventManagement = new System.Windows.Forms.ToolStripButton();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiOrderHistory = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -65,7 +66,7 @@
             this.EventManagement});
             this.toolStrip1.Location = new System.Drawing.Point(0, 0);
             this.toolStrip1.Name = "toolStrip1";
-            this.toolStrip1.Size = new System.Drawing.Size(1313, 27);
+            this.toolStrip1.Size = new System.Drawing.Size(1308, 27);
             this.toolStrip1.TabIndex = 13;
             this.toolStrip1.Text = "toolStrip1";
             // 
@@ -87,7 +88,8 @@
             this.tsddbUserMenu.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
             this.tsddbUserMenu.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsmiViewCart,
-            this.tsmiLogout});
+            this.tsmiLogout,
+            this.tsmiOrderHistory});
             this.tsddbUserMenu.Image = ((System.Drawing.Image)(resources.GetObject("tsddbUserMenu.Image")));
             this.tsddbUserMenu.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.tsddbUserMenu.Name = "tsddbUserMenu";
@@ -102,6 +104,7 @@
             this.tsmiViewCart.Name = "tsmiViewCart";
             this.tsmiViewCart.Size = new System.Drawing.Size(181, 26);
             this.tsmiViewCart.Text = "View Cart";
+            this.tsmiViewCart.Click += new System.EventHandler(this.tsmiViewCart_Click);
             // 
             // tsmiLogout
             // 
@@ -171,11 +174,19 @@
             this.toolStripMenuItem2.Size = new System.Drawing.Size(32, 19);
             this.toolStripMenuItem2.Text = "toolStripMenuItem2";
             // 
+            // tsmiOrderHistory
+            // 
+            this.tsmiOrderHistory.AccessibleName = "tsmiOrderHistory";
+            this.tsmiOrderHistory.Name = "tsmiOrderHistory";
+            this.tsmiOrderHistory.Size = new System.Drawing.Size(181, 26);
+            this.tsmiOrderHistory.Text = "Order History";
+            this.tsmiOrderHistory.Click += new System.EventHandler(this.tsmiOrderHistory_Click);
+            // 
             // frmProductPage
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1313, 509);
+            this.ClientSize = new System.Drawing.Size(1308, 509);
             this.Controls.Add(this.toolStrip1);
             this.Controls.Add(this.flpProducts);
             this.Name = "frmProductPage";
@@ -200,5 +211,6 @@
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem2;
         private System.Windows.Forms.ToolStripMenuItem tsmiLogout;
+        private System.Windows.Forms.ToolStripMenuItem tsmiOrderHistory;
     }
 }
